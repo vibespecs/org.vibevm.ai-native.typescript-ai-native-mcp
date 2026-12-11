@@ -2,7 +2,7 @@
 name = "typescript-ai-native-mcp"
 group = "org.vibevm.ai-native"
 kind = "mcp"
-version = "1.0.13"
+version = "1.0.15"
 epoch = 1
 format = "normal"
 authors = ["Oleg Chirukhin"]
@@ -19,7 +19,7 @@ requires_kinds = []
 # the vendored engines and the consumer's installed gates to ONE
 # resolved version set. Bumped in lockstep with the stack, always.
 [requires]
-packages = { "lang:org.vibevm.ai-native/typescript-ai-native-lang" = "=1.0.13" }
+packages = { "lang:org.vibevm.ai-native/typescript-ai-native-lang" = "=1.0.15" }
 
 [[binary]]
 name = "typescript-ai-native-mcp"
